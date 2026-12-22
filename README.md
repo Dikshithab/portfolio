@@ -18,8 +18,8 @@ Built with **React.js, Vite, JavaScript, and CSS**, featuring modern UI animatio
 
 ## 🌐 Live Portfolio
 
-- **Live Website:** [Visit My Portfolio](YOUR_VERCEL_URL)
-- **GitHub Repository:** [View Source Code](https://github.com/Dikshithab/shiva-portfolio)
+- **Live Website:** [Visit My Portfolio](https://portfolio-slx8.vercel.app/)
+- **GitHub Repository:** [View Source Code](https://github.com/Dikshithab/portfolio)
 - **LinkedIn:** [Connect With Me](https://www.linkedin.com/in/burra-shiva-dikshitha-353173350/)
 
 ---
